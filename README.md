@@ -2,6 +2,10 @@
 
 A modern, responsive personal portfolio built to showcase software development, backend, web, and AI engineering work.
 
+## Live Portfolio
+
+[Visit the portfolio](https://portfolio-ai-alpha-blue.vercel.app/)
+
 ## Overview
 
 This portfolio presents Jaykant's services, selected projects, background, skills, and contact information in a polished single-page experience. The interface uses a dark visual theme, responsive layouts, smooth motion, and reusable React components.
